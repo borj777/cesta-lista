@@ -1,16 +1,16 @@
 {
-  "generado": "2026-11-28T06:53:04.243Z",
+  "generado": "2026-11-29T06:48:20.706Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-11-28T06:53:04.243Z",
-      "productos": 4425,
-      "comprobado": "2026-11-28T06:53:04.243Z",
-      "duracionSegundos": 270,
+      "actualizado": "2026-11-29T06:48:20.706Z",
+      "productos": 4453,
+      "comprobado": "2026-11-29T06:48:20.706Z",
+      "duracionSegundos": 271,
       "peticiones": 154,
-      "sinVerificar": 203,
+      "sinVerificar": 202,
       "descartados": 0,
-      "avisosPrecioRef": 14,
+      "avisosPrecioRef": 13,
       "ejemplosAvisos": [
         {
           "id": "29540",
@@ -32,13 +32,6 @@
           "unidad": "kg",
           "calculado": 8.6667,
           "tienda": 9.56
-        },
-        {
-          "id": "14258",
-          "nombre": "Paleta de bellota ibérica 100% La Hacienda del Ibérico",
-          "unidad": "kg",
-          "calculado": 22.2222,
-          "tienda": 25
         },
         {
           "id": "58154",
@@ -115,10 +108,10 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-11-28T06:53:04.243Z",
+      "actualizado": "2026-11-29T06:48:20.706Z",
       "productos": 9499,
-      "comprobado": "2026-11-28T06:53:04.243Z",
-      "duracionSegundos": 179,
+      "comprobado": "2026-11-29T06:48:20.706Z",
+      "duracionSegundos": 185,
       "peticiones": 96,
       "sinVerificar": 426,
       "descartados": 0,
@@ -234,9 +227,9 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-11-28T06:53:04.243Z",
+      "actualizado": "2026-11-29T06:48:20.706Z",
       "productos": 47,
-      "comprobado": "2026-11-28T06:53:04.243Z",
+      "comprobado": "2026-11-29T06:48:20.706Z",
       "duracionSegundos": 1,
       "peticiones": 1,
       "sinVerificar": 6,
