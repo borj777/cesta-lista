@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-06T06:51:27.940Z",
+  "generado": "2026-12-07T07:10:39.885Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-06T06:51:27.940Z",
-      "productos": 4460,
-      "comprobado": "2026-12-06T06:51:27.940Z",
-      "duracionSegundos": 260,
+      "actualizado": "2026-12-07T07:10:39.885Z",
+      "productos": 4456,
+      "comprobado": "2026-12-07T07:10:39.885Z",
+      "duracionSegundos": 253,
       "peticiones": 154,
-      "sinVerificar": 211,
+      "sinVerificar": 210,
       "descartados": 0,
       "avisosPrecioRef": 12,
       "ejemplosAvisos": [
@@ -101,10 +101,10 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-06T06:51:27.940Z",
-      "productos": 9539,
-      "comprobado": "2026-12-06T06:51:27.940Z",
-      "duracionSegundos": 178,
+      "actualizado": "2026-12-07T07:10:39.885Z",
+      "productos": 9535,
+      "comprobado": "2026-12-07T07:10:39.885Z",
+      "duracionSegundos": 174,
       "peticiones": 97,
       "sinVerificar": 434,
       "descartados": 0,
@@ -227,18 +227,16 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-06T06:51:27.940Z",
-      "productos": 33,
-      "comprobado": "2026-12-06T06:51:27.940Z",
+      "actualizado": "2026-12-07T07:10:39.885Z",
+      "productos": 30,
+      "comprobado": "2026-12-07T07:10:39.885Z",
       "duracionSegundos": 1,
       "peticiones": 1,
-      "sinVerificar": 8,
-      "descartados": 1,
+      "sinVerificar": 2,
+      "descartados": 0,
       "avisosPrecioRef": 0,
       "ejemplosAvisos": [],
-      "ejemplosDescartados": [
-        "11004810 Baguetina integral 51%"
-      ]
+      "ejemplosDescartados": []
     }
   }
 }
