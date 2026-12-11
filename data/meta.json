@@ -1,16 +1,16 @@
 {
-  "generado": "2026-12-10T07:31:49.784Z",
+  "generado": "2026-12-11T07:26:40.211Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-10T07:31:49.784Z",
-      "productos": 4456,
-      "comprobado": "2026-12-10T07:31:49.784Z",
-      "duracionSegundos": 257,
+      "actualizado": "2026-12-11T07:26:40.211Z",
+      "productos": 4457,
+      "comprobado": "2026-12-11T07:26:40.211Z",
+      "duracionSegundos": 266,
       "peticiones": 154,
       "sinVerificar": 211,
       "descartados": 0,
-      "avisosPrecioRef": 13,
+      "avisosPrecioRef": 11,
       "ejemplosAvisos": [
         {
           "id": "29540",
@@ -39,13 +39,6 @@
           "unidad": "kg",
           "calculado": 15,
           "tienda": 18.75
-        },
-        {
-          "id": "18696",
-          "nombre": "Jamón de bellota ibérico 100% Iberibérico",
-          "unidad": "kg",
-          "calculado": 36.6667,
-          "tienda": 39.29
         },
         {
           "id": "72641",
@@ -83,13 +76,6 @@
           "tienda": 0.02
         },
         {
-          "id": "85713",
-          "nombre": "Hojaldrada La Muralla",
-          "unidad": "kg",
-          "calculado": 5.625,
-          "tienda": 5.5
-        },
-        {
           "id": "13053",
           "nombre": "Cheesecake con arándanos Hacendado",
           "unidad": "kg",
@@ -108,10 +94,10 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-10T07:31:49.784Z",
-      "productos": 9570,
-      "comprobado": "2026-12-10T07:31:49.784Z",
-      "duracionSegundos": 172,
+      "actualizado": "2026-12-11T07:26:40.211Z",
+      "productos": 9568,
+      "comprobado": "2026-12-11T07:26:40.211Z",
+      "duracionSegundos": 175,
       "peticiones": 97,
       "sinVerificar": 434,
       "descartados": 0,
@@ -227,9 +213,9 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-10T07:31:49.784Z",
+      "actualizado": "2026-12-11T07:26:40.211Z",
       "productos": 30,
-      "comprobado": "2026-12-10T07:31:49.784Z",
+      "comprobado": "2026-12-11T07:26:40.211Z",
       "duracionSegundos": 0,
       "peticiones": 1,
       "sinVerificar": 2,
