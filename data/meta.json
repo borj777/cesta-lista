@@ -1,16 +1,16 @@
 {
-  "generado": "2026-12-14T07:51:03.766Z",
+  "generado": "2026-12-15T07:31:42.502Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-14T07:51:03.766Z",
-      "productos": 4449,
-      "comprobado": "2026-12-14T07:51:03.766Z",
-      "duracionSegundos": 273,
+      "actualizado": "2026-12-15T07:31:42.502Z",
+      "productos": 4451,
+      "comprobado": "2026-12-15T07:31:42.502Z",
+      "duracionSegundos": 267,
       "peticiones": 154,
-      "sinVerificar": 209,
+      "sinVerificar": 213,
       "descartados": 0,
-      "avisosPrecioRef": 11,
+      "avisosPrecioRef": 12,
       "ejemplosAvisos": [
         {
           "id": "29540",
@@ -76,6 +76,13 @@
           "tienda": 0.02
         },
         {
+          "id": "85713",
+          "nombre": "Hojaldrada La Muralla",
+          "unidad": "kg",
+          "calculado": 5.625,
+          "tienda": 5.5
+        },
+        {
           "id": "13053",
           "nombre": "Cheesecake con arándanos Hacendado",
           "unidad": "kg",
@@ -94,14 +101,14 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-14T07:51:03.766Z",
-      "productos": 9540,
-      "comprobado": "2026-12-14T07:51:03.766Z",
-      "duracionSegundos": 183,
-      "peticiones": 97,
-      "sinVerificar": 436,
+      "actualizado": "2026-12-15T07:31:42.502Z",
+      "productos": 9470,
+      "comprobado": "2026-12-15T07:31:42.502Z",
+      "duracionSegundos": 199,
+      "peticiones": 96,
+      "sinVerificar": 432,
       "descartados": 0,
-      "avisosPrecioRef": 15,
+      "avisosPrecioRef": 16,
       "ejemplosAvisos": [
         {
           "id": "9744",
@@ -207,22 +214,31 @@
           "unidad": "lavado",
           "calculado": 0.0873,
           "tienda": 0.08
+        },
+        {
+          "id": "47620",
+          "nombre": "Oblea Dulce",
+          "unidad": "kg",
+          "calculado": 8.6111,
+          "tienda": 9.69
         }
       ],
       "ejemplosDescartados": []
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-14T07:51:03.766Z",
-      "productos": 23,
-      "comprobado": "2026-12-14T07:51:03.766Z",
+      "actualizado": "2026-12-15T07:31:42.502Z",
+      "productos": 30,
+      "comprobado": "2026-12-15T07:31:42.502Z",
       "duracionSegundos": 1,
       "peticiones": 1,
-      "sinVerificar": 2,
-      "descartados": 0,
+      "sinVerificar": 5,
+      "descartados": 1,
       "avisosPrecioRef": 0,
       "ejemplosAvisos": [],
-      "ejemplosDescartados": []
+      "ejemplosDescartados": [
+        "11151052 Pepino granel"
+      ]
     }
   }
 }
