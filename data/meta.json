@@ -1,16 +1,16 @@
 {
-  "generado": "2026-12-15T07:31:42.502Z",
+  "generado": "2026-12-16T06:34:45.007Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-15T07:31:42.502Z",
-      "productos": 4451,
-      "comprobado": "2026-12-15T07:31:42.502Z",
-      "duracionSegundos": 267,
-      "peticiones": 154,
-      "sinVerificar": 213,
+      "actualizado": "2026-12-16T06:34:45.007Z",
+      "productos": 4450,
+      "comprobado": "2026-12-16T06:34:45.007Z",
+      "duracionSegundos": 304,
+      "peticiones": 155,
+      "sinVerificar": 212,
       "descartados": 0,
-      "avisosPrecioRef": 12,
+      "avisosPrecioRef": 11,
       "ejemplosAvisos": [
         {
           "id": "29540",
@@ -76,13 +76,6 @@
           "tienda": 0.02
         },
         {
-          "id": "85713",
-          "nombre": "Hojaldrada La Muralla",
-          "unidad": "kg",
-          "calculado": 5.625,
-          "tienda": 5.5
-        },
-        {
           "id": "13053",
           "nombre": "Cheesecake con arándanos Hacendado",
           "unidad": "kg",
@@ -101,10 +94,10 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-15T07:31:42.502Z",
+      "actualizado": "2026-12-16T06:34:45.007Z",
       "productos": 9470,
-      "comprobado": "2026-12-15T07:31:42.502Z",
-      "duracionSegundos": 199,
+      "comprobado": "2026-12-16T06:34:45.007Z",
+      "duracionSegundos": 182,
       "peticiones": 96,
       "sinVerificar": 432,
       "descartados": 0,
@@ -227,9 +220,9 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-15T07:31:42.502Z",
+      "actualizado": "2026-12-16T06:34:45.007Z",
       "productos": 30,
-      "comprobado": "2026-12-15T07:31:42.502Z",
+      "comprobado": "2026-12-16T06:34:45.007Z",
       "duracionSegundos": 1,
       "peticiones": 1,
       "sinVerificar": 5,
