@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-16T06:34:45.007Z",
+  "generado": "2026-12-17T12:07:20.111Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-16T06:34:45.007Z",
-      "productos": 4450,
-      "comprobado": "2026-12-16T06:34:45.007Z",
-      "duracionSegundos": 304,
-      "peticiones": 155,
-      "sinVerificar": 212,
+      "actualizado": "2026-12-17T12:07:20.111Z",
+      "productos": 4454,
+      "comprobado": "2026-12-17T12:07:20.111Z",
+      "duracionSegundos": 265,
+      "peticiones": 154,
+      "sinVerificar": 215,
       "descartados": 0,
       "avisosPrecioRef": 11,
       "ejemplosAvisos": [
@@ -94,12 +94,12 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-16T06:34:45.007Z",
-      "productos": 9470,
-      "comprobado": "2026-12-16T06:34:45.007Z",
-      "duracionSegundos": 182,
+      "actualizado": "2026-12-17T12:07:20.111Z",
+      "productos": 9438,
+      "comprobado": "2026-12-17T12:07:20.111Z",
+      "duracionSegundos": 191,
       "peticiones": 96,
-      "sinVerificar": 432,
+      "sinVerificar": 431,
       "descartados": 0,
       "avisosPrecioRef": 16,
       "ejemplosAvisos": [
@@ -135,8 +135,8 @@
           "id": "17256",
           "nombre": "Tarta Princesa de la Abuela",
           "unidad": "kg",
-          "calculado": 11.0537,
-          "tienda": 12.92
+          "calculado": 8.2438,
+          "tienda": 9.64
         },
         {
           "id": "19650",
@@ -220,9 +220,9 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-16T06:34:45.007Z",
+      "actualizado": "2026-12-17T12:07:20.111Z",
       "productos": 30,
-      "comprobado": "2026-12-16T06:34:45.007Z",
+      "comprobado": "2026-12-17T12:07:20.111Z",
       "duracionSegundos": 1,
       "peticiones": 1,
       "sinVerificar": 5,
