@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-18T11:48:07.948Z",
+  "generado": "2026-12-19T11:15:56.552Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-18T11:48:07.948Z",
-      "productos": 4460,
-      "comprobado": "2026-12-18T11:48:07.948Z",
-      "duracionSegundos": 263,
-      "peticiones": 154,
+      "actualizado": "2026-12-19T11:15:56.552Z",
+      "productos": 4455,
+      "comprobado": "2026-12-19T11:15:56.552Z",
+      "duracionSegundos": 298,
+      "peticiones": 155,
       "sinVerificar": 215,
       "descartados": 0,
       "avisosPrecioRef": 11,
@@ -94,12 +94,12 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-18T11:48:07.948Z",
-      "productos": 9419,
-      "comprobado": "2026-12-18T11:48:07.948Z",
-      "duracionSegundos": 177,
-      "peticiones": 96,
-      "sinVerificar": 432,
+      "actualizado": "2026-12-19T11:15:56.552Z",
+      "productos": 9392,
+      "comprobado": "2026-12-19T11:15:56.552Z",
+      "duracionSegundos": 189,
+      "peticiones": 95,
+      "sinVerificar": 430,
       "descartados": 0,
       "avisosPrecioRef": 16,
       "ejemplosAvisos": [
@@ -220,17 +220,18 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-18T11:48:07.948Z",
-      "productos": 30,
-      "comprobado": "2026-12-18T11:48:07.948Z",
-      "duracionSegundos": 0,
+      "actualizado": "2026-12-19T11:15:56.552Z",
+      "productos": 29,
+      "comprobado": "2026-12-19T11:15:56.552Z",
+      "duracionSegundos": 1,
       "peticiones": 1,
       "sinVerificar": 5,
-      "descartados": 1,
+      "descartados": 2,
       "avisosPrecioRef": 0,
       "ejemplosAvisos": [],
       "ejemplosDescartados": [
-        "11151052 Pepino granel"
+        "11151052 Pepino granel",
+        "11151084 Tomate cherry rama"
       ]
     }
   }
