@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-24T12:58:56.680Z",
+  "generado": "2026-12-25T12:52:37.005Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-24T12:58:56.680Z",
+      "actualizado": "2026-12-25T12:52:37.005Z",
       "productos": 4444,
-      "comprobado": "2026-12-24T12:58:56.680Z",
-      "duracionSegundos": 262,
+      "comprobado": "2026-12-25T12:52:37.005Z",
+      "duracionSegundos": 256,
       "peticiones": 154,
       "sinVerificar": 214,
       "descartados": 0,
@@ -94,11 +94,11 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-24T12:58:56.680Z",
-      "productos": 9454,
-      "comprobado": "2026-12-24T12:58:56.680Z",
-      "duracionSegundos": 172,
-      "peticiones": 96,
+      "actualizado": "2026-12-25T12:52:37.005Z",
+      "productos": 9354,
+      "comprobado": "2026-12-25T12:52:37.005Z",
+      "duracionSegundos": 168,
+      "peticiones": 95,
       "sinVerificar": 427,
       "descartados": 0,
       "avisosPrecioRef": 16,
@@ -220,16 +220,18 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-24T12:58:56.680Z",
-      "productos": 35,
-      "comprobado": "2026-12-24T12:58:56.680Z",
+      "actualizado": "2026-12-25T12:52:37.005Z",
+      "productos": 34,
+      "comprobado": "2026-12-25T12:52:37.005Z",
       "duracionSegundos": 1,
       "peticiones": 1,
       "sinVerificar": 6,
-      "descartados": 0,
+      "descartados": 1,
       "avisosPrecioRef": 0,
       "ejemplosAvisos": [],
-      "ejemplosDescartados": []
+      "ejemplosDescartados": [
+        "11150941 Fresón bandeja 500 g"
+      ]
     }
   }
 }
