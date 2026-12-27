@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-26T12:09:46.121Z",
+  "generado": "2026-12-27T12:24:14.560Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-26T12:09:46.121Z",
-      "productos": 4447,
-      "comprobado": "2026-12-26T12:09:46.121Z",
-      "duracionSegundos": 267,
+      "actualizado": "2026-12-27T12:24:14.560Z",
+      "productos": 4441,
+      "comprobado": "2026-12-27T12:24:14.560Z",
+      "duracionSegundos": 263,
       "peticiones": 154,
-      "sinVerificar": 215,
+      "sinVerificar": 214,
       "descartados": 0,
       "avisosPrecioRef": 11,
       "ejemplosAvisos": [
@@ -94,9 +94,9 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-26T12:09:46.121Z",
+      "actualizado": "2026-12-27T12:24:14.560Z",
       "productos": 9354,
-      "comprobado": "2026-12-26T12:09:46.121Z",
+      "comprobado": "2026-12-27T12:24:14.560Z",
       "duracionSegundos": 184,
       "peticiones": 95,
       "sinVerificar": 427,
@@ -220,10 +220,10 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-26T12:09:46.121Z",
+      "actualizado": "2026-12-27T12:24:14.560Z",
       "productos": 34,
-      "comprobado": "2026-12-26T12:09:46.121Z",
-      "duracionSegundos": 1,
+      "comprobado": "2026-12-27T12:24:14.560Z",
+      "duracionSegundos": 0,
       "peticiones": 1,
       "sinVerificar": 6,
       "descartados": 1,
