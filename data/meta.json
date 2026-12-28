@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-27T12:24:14.560Z",
+  "generado": "2026-12-28T15:10:20.727Z",
   "tiendas": {
     "mercadona": {
       "estado": "ok",
-      "actualizado": "2026-12-27T12:24:14.560Z",
-      "productos": 4441,
-      "comprobado": "2026-12-27T12:24:14.560Z",
-      "duracionSegundos": 263,
+      "actualizado": "2026-12-28T15:10:20.727Z",
+      "productos": 4432,
+      "comprobado": "2026-12-28T15:10:20.727Z",
+      "duracionSegundos": 270,
       "peticiones": 154,
       "sinVerificar": 214,
       "descartados": 0,
@@ -94,10 +94,10 @@
     },
     "consum": {
       "estado": "ok",
-      "actualizado": "2026-12-27T12:24:14.560Z",
-      "productos": 9354,
-      "comprobado": "2026-12-27T12:24:14.560Z",
-      "duracionSegundos": 184,
+      "actualizado": "2026-12-28T15:10:20.727Z",
+      "productos": 9346,
+      "comprobado": "2026-12-28T15:10:20.727Z",
+      "duracionSegundos": 189,
       "peticiones": 95,
       "sinVerificar": 427,
       "descartados": 0,
@@ -220,17 +220,17 @@
     },
     "lidl": {
       "estado": "ok",
-      "actualizado": "2026-12-27T12:24:14.560Z",
-      "productos": 34,
-      "comprobado": "2026-12-27T12:24:14.560Z",
-      "duracionSegundos": 0,
+      "actualizado": "2026-12-28T15:10:20.727Z",
+      "productos": 38,
+      "comprobado": "2026-12-28T15:10:20.727Z",
+      "duracionSegundos": 1,
       "peticiones": 1,
-      "sinVerificar": 6,
+      "sinVerificar": 3,
       "descartados": 1,
       "avisosPrecioRef": 0,
       "ejemplosAvisos": [],
       "ejemplosDescartados": [
-        "11150941 Fresón bandeja 500 g"
+        "11151274 FLORALYS Mega rollo"
       ]
     }
   }
